@@ -264,7 +264,7 @@
         <h3>5. İsteğe bağlı anlık bildirimler</h3>
         <p>Bildirimler isteğe bağlıdır ve varsayılan olarak kapalıdır. Açmak için uygulama ayarlarındaki anahtarı kullanmanız ve işletim sisteminin bildirim iznini vermeniz gerekir. Bu anahtar iki ayrı amacı açar; ikisi de aynı tercih ve izin koşuluna bağlıdır.</p>
         <p><strong>Uzak iletiler (Firebase Cloud Messaging):</strong> Tercih ve izin verildiğinde uygulama, isteğe bağlı uzak iletiler için FCM kurulum tanımlayıcısını kullanabilir; iOS’ta Apple Push Notification service (APNs) de kullanılır. Bu özellik için analitik kullanılmaz. Uzak gönderimler yapıldığında bunlar hedefli testlerdir; pazarlama kampanyası yapılmaz. Anahtarı açmak, uzak bir bildirimin gönderileceğini veya başarıyla iletileceğini garanti etmez.</p>
-        <p><strong>Yerel cihaz hatırlatıcıları:</strong> Aynı tercih ve izinle cihaz, FCM uzak iletisi olmayan yerel hatırlatıcılar zamanlayabilir: (1) sıfır cana düşünce silahlanan ve doğal olarak tam doluma ulaşan can yenilemesi için “canlar doldu” hatırlatıcısı; (2) bundan bağımsız 7 günlük geri dönüş hatırlatıcısı. Bunlar cihazda zamanlanır; uzak teslimat başarısı iddiası taşımaz.</p>
+        <p><strong>Yerel cihaz hatırlatıcıları:</strong> Aynı tercih ve izinle cihaz, FCM uzak iletisi olmayan yerel hatırlatıcılar zamanlayabilir: (1) canlar sıfıra düştükten sonra tamamen dolduğunda “canlar doldu” hatırlatıcısı; (2) bundan bağımsız 7 günlük geri dönüş hatırlatıcısı. Bunlar cihazda zamanlanır.</p>
         <p>Bildirimleri uygulama ayarlarından veya sistem bildirim ayarlarından kapatarak geri çekebilirsiniz; kapatma yerel hatırlatıcıları da iptal eder.</p>
       </article>
 
@@ -286,7 +286,7 @@
 
       <article id="tr-9">
         <h3>9. Alıcılar ve ülkeler arası işleme</h3>
-        <p>İlgili işleve göre Google’ın reklam/mağaza hizmetleri, isteğe bağlı bildirimler açıkken Firebase Cloud Messaging, iOS’ta gerektiğinde Apple Push Notification service (APNs) ve Apple mağaza hizmetleri, Unity’nin etkin teknik hizmetleri ve e-posta hizmeti sağlayıcıları veri işleyebilir. Destek yazışmalarımız Gmail üzerinden yürütülür. Bu sağlayıcıların altyapıları başka ülkelerde bulunabilir. Gerekli aktarım koşulları ve güvenceleri, yayımlanan yapılandırma ve uygulanabilir hukuk bakımından değerlendirilmelidir. Kanuni bir talep veya yükümlülük olduğunda gerekli bilgiler yetkili makamlarla paylaşılabilir.</p>
+        <p>İlgili işleve göre Google’ın reklam/mağaza hizmetleri, isteğe bağlı uzak bildirimler açıkken Firebase Cloud Messaging, iOS’ta gerektiğinde Apple Push Notification service (APNs) ve Apple mağaza hizmetleri, Unity’nin etkin teknik hizmetleri ve e-posta hizmeti sağlayıcıları veri işleyebilir. Yerel hatırlatıcı zamanlamaları cihazda kalır. Destek yazışmalarımız Gmail üzerinden yürütülür. Bu sağlayıcıların altyapıları başka ülkelerde bulunabilir. Gerekli aktarım koşulları ve güvenceleri, yayımlanan yapılandırma ve uygulanabilir hukuk bakımından değerlendirilmelidir. Kanuni bir talep veya yükümlülük olduğunda gerekli bilgiler yetkili makamlarla paylaşılabilir.</p>
       </article>
 
       <article id="tr-10">
@@ -361,10 +361,11 @@
       <article id="en-3">
         <h3>3. Advertising</h3>
         <p>We use Google AdMob / Google Mobile Ads SDK on Android and iOS. Because the SDK is linked, it may process IP-derived location, identifiers, ad interactions and diagnostics for advertising, measurement and abuse prevention; configuration and privacy choices affect processing. Linking the SDK is not a claim that no SDK data is collected. Google describes TLS protection for SDK transmissions.</p>
-        <p>Current beta builds use Google’s official sample / TEST ad units (including the iOS beta). Sample test ads are still delivered by the linked SDK and may involve technical processing; they are not production ads and are not a consent exemption.</p>
-        <p>Watching an advertisement for an in-game life does not require you to provide sensitive information. Applicable choices and consent must be provided according to the released advertising configuration and regional rules. This policy is not itself an advertising consent form.</p>
+        <p>The Android closed-test build uses the verified AdMob app id for package <code>com.miragegames.ringvalley</code>, while rewarded and interstitial units remain Google’s official sample / TEST unit ids. The iOS beta continues to use Google’s official TEST app and ad unit ids. TEST units are still delivered by the linked SDK and may involve technical processing; they are not production ad units and are not a consent exemption.</p>
+        <p>Google User Messaging Platform (UMP) may present a privacy or consent message where required by the AdMob app configuration and applicable regional rules. This policy text is not that consent form; any choices shown are handled through the UMP flow.</p>
+        <p>Watching an advertisement for an in-game life does not require you to provide sensitive information. Applicable choices and consent must be provided according to the released advertising configuration and regional rules.</p>
         <p>Google information: <a href="https://policies.google.com/privacy" rel="noopener noreferrer">policies.google.com/privacy</a> and <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">policies.google.com/technologies/partner-sites</a>.</p>
-        <p>You can manage advertising preferences in Android privacy/ad settings or iOS privacy / Apple Advertising settings. These controls should not be assumed to stop every kind of technical processing. This app does not present an App Tracking Transparency IDFA prompt for the current child-treated TEST configuration.</p>
+        <p>You can manage advertising preferences in Android privacy/ad settings or iOS privacy / Apple Advertising settings. These controls should not be assumed to stop every kind of technical processing. This app does not present an App Tracking Transparency IDFA prompt for the current child-treated configuration.</p>
       </article>
 
       <article id="en-4">
@@ -375,7 +376,10 @@
 
       <article id="en-5">
         <h3>5. Optional push notifications</h3>
-        <p>In the beta, remote push notifications are optional and off by default. Enabling them requires the in-app settings switch and your operating system’s notification permission. A Firebase Cloud Messaging installation identifier is used to deliver and test notifications; on iOS, Apple Push Notification service (APNs) is also used. Analytics are not used for this feature. Current remote sends are targeted tests only; there are no marketing campaigns. You can withdraw by turning notifications off in app settings or system notification settings.</p>
+        <p>Notifications are optional and off by default. Enabling them requires the in-app settings switch and your operating system’s notification permission. That switch covers two distinct purposes, both gated by the same preference and permission.</p>
+        <p><strong>Remote messages (Firebase Cloud Messaging):</strong> When preference and permission are granted, the app may use an FCM installation identifier for optional remote messages; on iOS, Apple Push Notification service (APNs) is also used. Analytics are not used for this feature. When remote sends occur, they are targeted tests only; there are no marketing campaigns. Turning the switch on does not guarantee that any remote notification will be sent or successfully delivered.</p>
+        <p><strong>Local device reminders:</strong> With the same preference and permission, the device may schedule local reminders that are not FCM remote pushes: (1) a lives-full reminder when lives fully refill after dropping to zero; (2) an independent 7-day return reminder. These are scheduled on the device.</p>
+        <p>You can withdraw by turning notifications off in app settings or system notification settings; turning them off also cancels owned local reminders.</p>
       </article>
 
       <article id="en-6">
@@ -391,12 +395,12 @@
 
       <article id="en-8">
         <h3>8. Purposes and legal basis</h3>
-        <p>Information is used to provide gameplay functions, remember preferences, answer support requests, investigate technical issues, operate advertising services, deliver optional push notifications when enabled and meet applicable obligations. Any required choice or consent for optional processing must be obtained separately under applicable regional rules. This policy does not seek blanket consent.</p>
+        <p>Information is used to provide gameplay functions, remember preferences, answer support requests, investigate technical issues, operate advertising services (including AdMob/UMP), attempt optional remote FCM delivery when enabled and when a send occurs, schedule local lives-full and 7-day reminders, and meet applicable obligations. Any required choice or consent for optional processing must be obtained separately under applicable regional rules. This policy does not seek blanket consent.</p>
       </article>
 
       <article id="en-9">
         <h3>9. Recipients and international processing</h3>
-        <p>Depending on the feature, data may be processed by Google’s advertising/store services, Firebase Cloud Messaging when optional notifications are enabled, Apple Push Notification service (APNs) and Apple store services where applicable, enabled Unity technical services and email providers. Our support inbox uses Gmail. Provider infrastructure may be in other countries. Applicable transfer conditions and safeguards must be assessed for the released configuration and relevant law. Necessary information may also be disclosed to competent authorities where a legal duty or lawful request applies.</p>
+        <p>Depending on the feature, data may be processed by Google’s advertising/store services, Firebase Cloud Messaging when optional remote notifications are enabled, Apple Push Notification service (APNs) and Apple store services where applicable, enabled Unity technical services and email providers. Local reminder schedules stay on the device. Our support inbox uses Gmail. Provider infrastructure may be in other countries. Applicable transfer conditions and safeguards must be assessed for the released configuration and relevant law. Necessary information may also be disclosed to competent authorities where a legal duty or lawful request applies.</p>
       </article>
 
       <article id="en-10">
