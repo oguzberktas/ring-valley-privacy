@@ -3,634 +3,429 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ring Valley Color Stack Puzzle — Privacy Policy</title>
-  <meta name="description" content="Privacy policy for Ring Valley: Color Stack Puzzle (Android and iOS beta).">
+  <title>Ring Valley Color Stack Puzzle — Privacy Policy / Gizlilik Politikası</title>
   <style>
     :root {
-      --bg: #f6f3ee;
-      --bg-accent: #ebe4d8;
-      --ink: #1c1916;
-      --muted: #5c534a;
-      --line: #d4cbbd;
-      --surface: #fffcf7;
-      --accent: #2f5d4a;
-      --accent-soft: #e4efe9;
-      --focus: #1a6b4f;
-      --max: 42rem;
+      --bg: #f7f4ef;
+      --ink: #1a1f1c;
+      --muted: #4a524c;
+      --line: #d5d0c6;
+      --accent: #2f6b4f;
+      --accent-soft: #e3efe8;
+      --card: #fffdf9;
+      --max: 40rem;
     }
 
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
-    html {
-      scroll-behavior: smooth;
-    }
+    html { scroll-behavior: smooth; }
 
     body {
       margin: 0;
-      min-height: 100vh;
-      color: var(--ink);
-      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
-      font-size: 1.0625rem;
+      font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-size: 1.05rem;
       line-height: 1.65;
+      color: var(--ink);
       background:
-        radial-gradient(120% 80% at 100% 0%, #e8f0ea 0%, transparent 55%),
-        radial-gradient(90% 60% at 0% 100%, #f0e8dc 0%, transparent 50%),
+        radial-gradient(ellipse 120% 80% at 0% 0%, #e8f0ea 0%, transparent 55%),
+        radial-gradient(ellipse 100% 60% at 100% 10%, #efe8dc 0%, transparent 50%),
         var(--bg);
     }
 
-    a {
-      color: var(--accent);
-      text-underline-offset: 0.15em;
-    }
-
-    a:hover {
-      color: var(--focus);
-    }
+    a { color: var(--accent); }
 
     .wrap {
-      width: min(100% - 2rem, var(--max));
-      margin-inline: auto;
-      padding: 1.25rem 0 3.5rem;
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 1.25rem 1.15rem 3.5rem;
     }
 
-    .topbar {
+    .lang-bar {
+      position: sticky;
+      top: 0;
+      z-index: 2;
       display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem 1rem;
-      margin-bottom: 1.75rem;
-      padding-bottom: 1rem;
+      gap: 0.5rem;
+      padding: 0.65rem 0;
+      margin: 0 -0.15rem 1.25rem;
+      background: color-mix(in srgb, var(--bg) 88%, white);
+      backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--line);
     }
 
-    .brand {
-      font-family: "Avenir Next", "Segoe UI", Candara, sans-serif;
-      font-size: 0.8rem;
-      font-weight: 650;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      color: var(--muted);
-    }
-
-    .lang {
-      display: inline-flex;
-      gap: 0.25rem;
-      padding: 0.2rem;
+    .lang-bar a {
+      flex: 1;
+      text-align: center;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 0.55rem 0.75rem;
+      border-radius: 0.55rem;
+      color: var(--ink);
+      background: var(--card);
       border: 1px solid var(--line);
-      border-radius: 999px;
-      background: var(--surface);
     }
 
-    .lang button {
-      appearance: none;
-      border: 0;
-      border-radius: 999px;
-      padding: 0.4rem 0.85rem;
-      font: 650 0.8rem/1 "Avenir Next", "Segoe UI", Candara, sans-serif;
-      letter-spacing: 0.03em;
-      color: var(--muted);
-      background: transparent;
-      cursor: pointer;
+    .lang-bar a:hover,
+    .lang-bar a:focus-visible {
+      background: var(--accent-soft);
+      border-color: color-mix(in srgb, var(--accent) 35%, var(--line));
+      outline: none;
     }
 
-    .lang button[aria-pressed="true"] {
-      color: var(--surface);
-      background: var(--accent);
+    header.page-head {
+      margin-bottom: 1.75rem;
     }
 
-    .lang button:focus-visible {
-      outline: 2px solid var(--focus);
-      outline-offset: 2px;
-    }
-
-    .hero {
-      margin-bottom: 1.5rem;
-    }
-
-    h1 {
-      margin: 0 0 0.65rem;
-      font-family: "Avenir Next", "Segoe UI", Candara, sans-serif;
-      font-size: clamp(1.55rem, 4.5vw, 2rem);
-      font-weight: 700;
-      line-height: 1.2;
+    .brand {
+      margin: 0 0 0.35rem;
+      font-size: clamp(1.35rem, 4.8vw, 1.7rem);
+      line-height: 1.25;
       letter-spacing: -0.02em;
+      color: var(--accent);
+    }
+
+    .subtitle {
+      margin: 0 0 0.85rem;
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--ink);
     }
 
     .meta {
       margin: 0;
-      color: var(--muted);
       font-size: 0.95rem;
+      color: var(--muted);
     }
 
-    .scope {
+    .toc {
       margin: 1.25rem 0 0;
       padding: 0.9rem 1rem;
-      border-left: 3px solid var(--accent);
-      background: var(--accent-soft);
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 0.7rem;
+    }
+
+    .toc summary {
+      cursor: pointer;
+      font-weight: 600;
       color: var(--ink);
-      font-size: 0.95rem;
     }
 
-    .scope strong {
-      font-weight: 700;
-    }
-
-    h2 {
-      margin: 2rem 0 0.65rem;
-      padding-top: 0.35rem;
-      border-top: 1px solid var(--line);
-      font-family: "Avenir Next", "Segoe UI", Candara, sans-serif;
-      font-size: 1.05rem;
-      font-weight: 700;
-      letter-spacing: -0.01em;
-    }
-
-    h2:first-of-type {
-      border-top: 0;
-      padding-top: 0;
-    }
-
-    p,
-    ul {
-      margin: 0 0 0.85rem;
-    }
-
-    ul {
+    .toc ol {
+      margin: 0.75rem 0 0;
       padding-left: 1.2rem;
     }
 
-    li {
-      margin-bottom: 0.35rem;
+    .toc li { margin: 0.25rem 0; }
+
+    .toc a { text-decoration: none; }
+
+    .toc a:hover { text-decoration: underline; }
+
+    section.lang {
+      margin-top: 2.25rem;
+      padding-top: 0.25rem;
     }
 
-    .contact {
-      margin-top: 2rem;
-      padding: 1rem 1.1rem;
-      border: 1px solid var(--line);
-      border-radius: 0.75rem;
-      background: var(--surface);
+    section.lang + section.lang {
+      border-top: 1px solid var(--line);
+      padding-top: 2rem;
     }
 
-    .contact p {
-      margin: 0;
+    h2.section-title {
+      margin: 0 0 0.35rem;
+      font-size: 1.35rem;
+      letter-spacing: -0.015em;
     }
 
-    .contact a {
-      font-family: "Avenir Next", "Segoe UI", Candara, sans-serif;
-      font-weight: 650;
-      word-break: break-all;
+    article {
+      margin: 1.6rem 0 0;
+      scroll-margin-top: 3.75rem;
+    }
+
+    article h3 {
+      margin: 0 0 0.55rem;
+      font-size: 1.08rem;
+      line-height: 1.35;
+    }
+
+    article p,
+    article ul {
+      margin: 0 0 0.75rem;
+      color: var(--ink);
+    }
+
+    article ul {
+      padding-left: 1.2rem;
+    }
+
+    article li { margin: 0.3rem 0; }
+
+    .contact-block {
+      margin: 0.85rem 0 0;
+      padding: 0.85rem 1rem;
+      background: var(--accent-soft);
+      border-radius: 0.6rem;
+    }
+
+    .contact-block p {
+      margin: 0.35rem 0;
+      font-size: 0.98rem;
     }
 
     footer {
       margin-top: 2.5rem;
       padding-top: 1rem;
       border-top: 1px solid var(--line);
+      font-size: 0.9rem;
       color: var(--muted);
-      font-size: 0.88rem;
     }
 
-    [hidden] {
-      display: none !important;
-    }
-
-    @media (max-width: 420px) {
-      .wrap {
-        width: min(100% - 1.25rem, var(--max));
-      }
-
-      body {
-        font-size: 1rem;
-      }
+    .back-top {
+      display: inline-block;
+      margin-top: 0.5rem;
+      font-size: 0.9rem;
     }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <div class="topbar">
-      <div class="brand">Ring Valley</div>
-      <div class="lang" role="group" aria-label="Language">
-        <button type="button" id="btn-tr" aria-pressed="true" data-lang="tr">TR</button>
-        <button type="button" id="btn-en" aria-pressed="false" data-lang="en">EN</button>
-      </div>
-    </div>
+    <nav class="lang-bar" aria-label="Language / Dil">
+      <a href="#tr">Türkçe</a>
+      <a href="#en">English</a>
+    </nav>
 
-    <article id="policy-tr" lang="tr">
-      <header class="hero">
-        <h1>Ring Valley Color Stack Puzzle — Gizlilik Politikası</h1>
-        <p class="meta">Son güncelleme: 28 Kasım 2026</p>
-        <p class="scope">
-          <strong>Kapsam:</strong> Bu metin, Android ve iOS için <em>mevcut beta</em> sürümlerini açıklar.
-          Hedef kitle yayıncı niyetiyle 4 yaş ve üzeridir (çocuklar dahil); mağazanın resmî yaş derecelendirmesi henüz alınmamıştır.
-          Güncel beta sürümleri Google’ın örnek / TEST reklam birimlerini kullanır; üretim reklamı veya onaylı mağaza üretim yapılandırması iddiası değildir.
-        </p>
-      </header>
+    <header class="page-head">
+      <p class="brand">Ring Valley Color Stack Puzzle</p>
+      <p class="subtitle">Gizlilik Politikası / Privacy Policy</p>
+      <p class="meta">Son güncelleme / Last updated: 29 Kasım / November 2026</p>
+    </header>
 
-      <h2>1. Uygulama ve iletişim</h2>
-      <p>
-        Bu metin, Ring Valley markalı <em>Ring Valley: Color Stack Puzzle</em> oyununu Android ve iOS için açıklar.
-        Mağaza başlığı <em>Ring Valley Color Stack Puzzle</em> olarak kullanılacaktır.
-      </p>
-      <ul>
-        <li>Yayıncı / veri sorumlusu: Oğuz Berktaş (bireysel geliştirici)</li>
-        <li>Yerleşik olduğu ülke: Türkiye</li>
-        <li>Gizlilik ve destek: <a href="mailto:support.mirage.games@gmail.com">support.mirage.games@gmail.com</a></li>
-      </ul>
+    <!-- ========== TÜRKÇE ========== -->
+    <section id="tr" class="lang" lang="tr" aria-labelledby="tr-title">
+      <h2 id="tr-title" class="section-title">Gizlilik Politikası</h2>
+      <p class="meta">Bu metin, mevcut Android ve iOS beta sürümlerindeki uygulamaları açıklar. Üretim reklam yapılandırması veya cihaz ağ trafiği doğrulaması iddiası içermez.</p>
 
-      <h2>2. Oyun kayıtları ve tercihler</h2>
-      <p>
-        Oyun; bölüm ilerlemesi, kazanılan yıldızlar, can sayısı ve yenilenme zamanları, yarım kalan denemeler,
-        ses / titreşim / yardım tercihleri, seçilen avatar, başlangıç yönlendirmeleri, gizlilik bilgilendirmesinin
-        görüntülenme sürümü ve değerlendirme daveti tercihleri gibi bilgileri cihazdaki uygulama alanında saklar.
-        Bunlar ilerlemeyi sürdürmek, bilgilendirmeyi her açılışta tekrar göstermemek ve aynı can işleminin tekrar
-        uygulanmasını önlemek için kullanılır. Bilgilendirme ekranında devam etmeniz, reklam veya başka veri işlemleri
-        için açık rıza verdiğiniz ya da ebeveyn onayı alındığı anlamına gelmez.
-      </p>
-      <p>
-        Mevcut sürümde oyun hesabı oluşturulmaz ve bu oyun kayıtları bizim işlettiğimiz bir oyun sunucusuna veya
-        bulut kayıt hesabına yüklenmez. Cihaz yedekleme / aktarım özellikleri işletim sistemi ve hesap ayarlarınıza
-        bağlıdır (örneğin Android yedekleme / Google hesabı veya iCloud / Apple Kimliği ayarları).
-      </p>
-      <p>
-        Oyun, kamera, mikrofon, rehber veya GPS konum izni istemez. Video simgesi ödüllü reklamı temsil eder;
-        kamera kaydı yapmaz. Bu, reklam hizmetlerinin IP adresinden yaklaşık konum çıkaramayacağı anlamına gelmez.
-      </p>
+      <details class="toc">
+        <summary>İçindekiler</summary>
+        <ol>
+          <li><a href="#tr-1">Uygulama ve iletişim</a></li>
+          <li><a href="#tr-2">Oyun kayıtları ve tercihler</a></li>
+          <li><a href="#tr-3">Reklam hizmetleri</a></li>
+          <li><a href="#tr-4">Oyun motorunun teknik hizmetleri</a></li>
+          <li><a href="#tr-5">İsteğe bağlı anlık bildirimler</a></li>
+          <li><a href="#tr-6">Geri bildirim ve e-posta</a></li>
+          <li><a href="#tr-7">Mağaza değerlendirmeleri ve dış bağlantılar</a></li>
+          <li><a href="#tr-8">Amaçlar ve hukuki dayanak</a></li>
+          <li><a href="#tr-9">Alıcılar ve ülkeler arası işleme</a></li>
+          <li><a href="#tr-10">Saklama ve silme</a></li>
+          <li><a href="#tr-11">Çocuklar</a></li>
+          <li><a href="#tr-12">Güvenlik ve haklarınız</a></li>
+          <li><a href="#tr-13">Değişiklikler</a></li>
+        </ol>
+      </details>
 
-      <h2>3. Reklam hizmetleri</h2>
-      <p>
-        Android ve iOS sürümlerinde Google AdMob / Google Mobile Ads SDK kullanılır. SDK bağlı olduğu için reklam
-        sunumu ve ölçümü ile kötüye kullanımın önlenmesi amacıyla IP adresi ve buradan türeyen yaklaşık konum,
-        reklam / cihaz tanımlayıcıları, reklam etkileşimleri ve teknik tanılama verilerini işleyebilir. SDK’nın bağlı
-        olması, hiçbir SDK verisi toplanmadığı iddiası değildir. Google bu SDK aktarımlarında TLS kullandığını bildirir.
-      </p>
-      <p>
-        Güncel beta sürümleri Google’ın resmi örnek / TEST reklam birimlerini kullanır (iOS beta dahil). Örnek test
-        reklamları da bağlı SDK üzerinden gelir ve teknik işlem içerebilir; üretim reklamı değildir ve onay muafiyeti
-        sağlamaz.
-      </p>
-      <p>
-        Reklam izlemek karşılığında verilen oyun içi can ödülü, hassas bilgi paylaşmanız koşuluna bağlanmaz.
-        Kullanılabilir seçenekler ve gerekli onaylar, yayımlanan sürümün reklam yapılandırması ve geçerli bölgesel
-        kurallar doğrultusunda sunulmalıdır. Bu politika tek başına reklam onayı değildir.
-      </p>
-      <p>
-        Google’ın açıklamaları:
-        <a href="https://policies.google.com/privacy" rel="noopener noreferrer">policies.google.com/privacy</a>
-        ve
-        <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">partner-sites</a>.
-      </p>
-      <p>
-        Reklam tercihlerinizi Android gizlilik / reklam ayarlarından veya iOS gizlilik / Apple Advertising ayarlarından
-        yönetebilirsiniz. Tercih değişikliğinin her tür teknik veri işlemeyi durdurduğu varsayılmamalıdır. Bu uygulama,
-        mevcut çocuklara yönelik TEST yapılandırmasında App Tracking Transparency IDFA istemi göstermez.
-      </p>
+      <article id="tr-1">
+        <h3>1. Uygulama ve iletişim</h3>
+        <p>Bu metin, Ring Valley markalı <strong>Ring Valley: Color Stack Puzzle</strong> oyununu Android ve iOS için açıklar. Mağaza başlığı <strong>Ring Valley Color Stack Puzzle</strong> olarak kullanılabilir.</p>
+        <div class="contact-block">
+          <p><strong>Yayıncı / veri sorumlusu:</strong> Oğuz Berktaş (bireysel geliştirici)</p>
+          <p><strong>Yerleşik olduğu ülke:</strong> Türkiye</p>
+          <p><strong>Gizlilik ve destek:</strong> <a href="mailto:support.mirage.games@gmail.com">support.mirage.games@gmail.com</a></p>
+        </div>
+      </article>
 
-      <h2>4. Oyun motorunun teknik hizmetleri</h2>
-      <p>
-        Oyun Unity motoruyla hazırlanmıştır. Etkin teknik / tanılama özelliklerine bağlı olarak cihaz ve uygulama
-        bilgileri, hata ve performans verileri Unity tarafından işlenebilir. Bu kullanım oyun kararlılığını anlamaya
-        yöneliktir; reklam SDK’sından ayrı değerlendirilir.
-      </p>
-      <p>
-        Unity’nin oyuncu gizlilik açıklaması:
-        <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener noreferrer">unity.com/legal/…</a>
-      </p>
+      <article id="tr-2">
+        <h3>2. Oyun kayıtları ve tercihler</h3>
+        <p>Oyun; bölüm ilerlemesi, kazanılan yıldızlar, can sayısı ve yenilenme zamanları, yarım kalan denemeler, ses/titreşim/yardım tercihleri, seçilen avatar, başlangıç yönlendirmeleri, gizlilik bilgilendirmesinin görüntülenme sürümü ve değerlendirme daveti tercihleri gibi bilgileri cihazdaki uygulama alanında saklar. Bunlar ilerlemeyi sürdürmek, bilgilendirmeyi her açılışta tekrar göstermemek ve aynı can işleminin tekrar uygulanmasını önlemek için kullanılır.</p>
+        <p>Bilgilendirme ekranında devam etmeniz, reklam veya başka veri işlemleri için açık rıza verdiğiniz ya da ebeveyn onayı alındığı anlamına gelmez.</p>
+        <p>Mevcut sürümde oyun hesabı oluşturulmaz ve bu oyun kayıtları bizim işlettiğimiz bir oyun sunucusuna veya bulut kayıt hesabına yüklenmez. Cihaz yedekleme/aktarım özellikleri işletim sistemi ve hesap ayarlarınıza bağlıdır (örneğin Android yedekleme / Google hesabı veya iCloud / Apple Kimliği ayarları).</p>
+        <p>Oyun; kamera, mikrofon, rehber veya GPS konum izni istemez. Video simgesi ödüllü reklamı temsil eder; kamera kaydı yapmaz. Bu, reklam hizmetlerinin IP adresinden yaklaşık konum çıkaramayacağı anlamına gelmez.</p>
+      </article>
 
-      <h2>5. Geri bildirim ve e-posta</h2>
-      <p>
-        Geri bildirim yazmak isteğe bağlıdır. E-posta seçeneği, yazdığınız metni ve uygulama sürüm bilgisini otomatik
-        olarak cihazınızdaki e-posta uygulamasının taslağına aktarır. Oyun otomatik e-posta göndermez. Gönderimi e-posta
-        uygulamasında siz tamamladığınızda mesajınız, gönderen e-posta adresiniz ve e-posta hizmetinin oluşturduğu ileti
-        bilgileri destek adresimize ulaşır.
-      </p>
-      <p>
-        Bu bilgileri talebinizi anlamak, yanıtlamak ve sorunları gidermek için kullanırız. Lütfen şifre, ödeme kartı
-        bilgisi veya gereksiz hassas bilgi göndermeyin. Kopyala seçeneği metni cihaz panosuna koyar. E-posta ve pano
-        davranışları kullandığınız cihaz ve uygulamaların ayarlarına da bağlıdır.
-      </p>
+      <article id="tr-3">
+        <h3>3. Reklam hizmetleri</h3>
+        <p>Android ve iOS sürümlerinde Google AdMob / Google Mobile Ads SDK kullanılır. SDK bağlı olduğu için reklam sunumu ve ölçümü ile kötüye kullanımın önlenmesi amacıyla IP adresi ve buradan türeyen yaklaşık konum, reklam/cihaz tanımlayıcıları, reklam etkileşimleri ve teknik tanılama verilerini işleyebilir. SDK’nın bağlı olması, hiçbir SDK verisi toplanmadığı iddiası değildir. Google, bu SDK aktarımlarında TLS kullandığını bildirir.</p>
+        <p>Güncel beta sürümleri Google’ın resmi örnek / TEST reklam birimlerini kullanır (iOS beta dahil). Örnek test reklamları da bağlı SDK üzerinden gelir ve teknik işlem içerebilir; üretim reklamı değildir ve onay muafiyeti sağlamaz.</p>
+        <p>Reklam izlemek karşılığında verilen oyun içi can ödülü, hassas bilgi paylaşmanız koşuluna bağlanmaz. Kullanılabilir seçenekler ve gerekli onaylar, yayımlanan sürümün reklam yapılandırması ve geçerli bölgesel kurallar doğrultusunda sunulmalıdır. Bu politika tek başına reklam onayı değildir.</p>
+        <p>Google’ın açıklamaları: <a href="https://policies.google.com/privacy" rel="noopener noreferrer">policies.google.com/privacy</a> ve <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">policies.google.com/technologies/partner-sites</a>.</p>
+        <p>Reklam tercihlerinizi Android gizlilik/reklam ayarlarından veya iOS gizlilik / Apple Advertising ayarlarından yönetebilirsiniz. Tercih değişikliğinin her tür teknik veri işlemeyi durdurduğu varsayılmamalıdır. Bu uygulama, mevcut çocuklara yönelik TEST yapılandırmasında App Tracking Transparency IDFA istemi göstermez.</p>
+      </article>
 
-      <h2>6. Mağaza değerlendirmeleri ve dış bağlantılar</h2>
-      <p>
-        Oyla seçeneği sizi Google Play’e (Android) veya App Store’a (iOS) yönlendirebilir. Mağazaya gönderdiğiniz
-        değerlendirmeler ilgili mağazanın kendi hizmet ve gizlilik koşullarına tabidir. Oyundaki yerel davet kaydı,
-        gerçekten değerlendirme gönderdiğinizi doğrulamaz; yalnızca davet tercihlerinizi hatırlar. Oyunun kendi
-        kullanıcı hesabı veya değerlendirme profili bulunmaz.
-      </p>
+      <article id="tr-4">
+        <h3>4. Oyun motorunun teknik hizmetleri</h3>
+        <p>Oyun Unity motoruyla hazırlanmıştır. Etkin teknik/tanılama özelliklerine bağlı olarak cihaz ve uygulama bilgileri, hata ve performans verileri Unity tarafından işlenebilir. Bu kullanım oyun kararlılığını anlamaya yöneliktir; reklam SDK’sından ayrı değerlendirilir.</p>
+        <p>Unity’nin oyuncu gizlilik açıklaması: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener noreferrer">unity.com/legal/game-player-and-app-user-privacy-policy</a>.</p>
+      </article>
 
-      <h2>7. Amaçlar ve hukuki dayanak</h2>
-      <p>
-        Bilgiler, oyun işlevlerini sağlamak, tercihleri hatırlamak, destek vermek, teknik sorunları incelemek, reklam
-        hizmetlerini yürütmek ve geçerli yükümlülükleri karşılamak için işlenir. Zorunlu olmayan işlemler için gerekli
-        seçim veya onay, ilgili bölgesel kurallara göre ayrıca alınmalıdır.
-      </p>
-      <p>
-        Türkiye’de destek yanıtı, hak talepleri ve zorunlu kayıtlar bakımından uygulanacak KVKK işleme şartları ile
-        reklam / teknik hizmetlerin gerekli izinleri ayrı ayrı değerlendirilir. Yurt dışı dağıtımda ilgili yerel
-        koşullar da uygulanabilir. Bu politika toplu rıza beyanı değildir.
-      </p>
+      <article id="tr-5">
+        <h3>5. İsteğe bağlı anlık bildirimler</h3>
+        <p>Beta sürümünde uzak anlık bildirimler isteğe bağlıdır ve varsayılan olarak kapalıdır. Açmak için uygulama ayarlarındaki anahtarı kullanmanız ve işletim sisteminin bildirim iznini vermeniz gerekir. Bildirimleri iletmek ve test etmek için Firebase Cloud Messaging kurulum tanımlayıcısı kullanılır; iOS’ta Apple Push Notification service (APNs) de kullanılır. Bu özellik için analitik kullanılmaz. Mevcut uzak gönderimler yalnızca hedefli testlerdir; pazarlama kampanyası yapılmaz. Bildirimleri uygulama ayarlarından veya sistem bildirim ayarlarından kapatarak geri çekebilirsiniz.</p>
+      </article>
 
-      <h2>8. Alıcılar ve ülkeler arası işleme</h2>
-      <p>
-        İlgili işleve göre Google’ın reklam / mağaza hizmetleri, gerektiğinde Apple mağaza hizmetleri, Unity’nin etkin
-        teknik hizmetleri ve e-posta hizmeti sağlayıcıları veri işleyebilir. Destek yazışmalarımız Gmail üzerinden
-        yürütülür. Bu sağlayıcıların altyapıları başka ülkelerde bulunabilir. Gerekli aktarım koşulları ve güvenceleri,
-        yayımlanan yapılandırma ve uygulanabilir hukuk bakımından değerlendirilir. Kanuni bir talep veya yükümlülük
-        olduğunda gerekli bilgiler yetkili makamlarla paylaşılabilir.
-      </p>
+      <article id="tr-6">
+        <h3>6. Geri bildirim ve e-posta</h3>
+        <p>Geri bildirim yazmak isteğe bağlıdır. E-posta seçeneği, yazdığınız metni ve uygulama sürüm bilgisini otomatik olarak cihazınızdaki e-posta uygulamasının taslağına aktarır. Oyun otomatik e-posta göndermez. Gönderimi e-posta uygulamasında siz tamamladığınızda mesajınız, gönderen e-posta adresiniz ve e-posta hizmetinin oluşturduğu ileti bilgileri destek adresimize ulaşır.</p>
+        <p>Bu bilgileri talebinizi anlamak, yanıtlamak ve sorunları gidermek için kullanırız. Lütfen şifre, ödeme kartı bilgisi veya gereksiz hassas bilgi göndermeyin. Kopyala seçeneği metni cihaz panosuna koyar. E-posta ve pano davranışları kullandığınız cihaz ve uygulamaların ayarlarına da bağlıdır.</p>
+      </article>
 
-      <h2>9. Saklama ve silme</h2>
-      <p>
-        Cihazdaki oyun kayıtlarını Android’de uygulama verisini temizleyerek veya iOS’ta uygulamayı silerek (ve varsa
-        ilgili cihaz yedeklerini yöneterek) silebilirsiniz. Bu işlem ilerlemenizi ve tercihlerinizi kaybettirebilir;
-        geri alınamayabilir. İşletim sistemi yedekleri varsa bunlar ayrı yedekleme ayarlarından yönetilir. Cihazınızdaki
-        kayıtları kendi sunucumuzda tutmadığımız için bunları uzaktan geri getiremeyiz.
-      </p>
-      <p>
-        Destek yazışmaları, talebin sonuçlanmasından itibaren 3 ay sonra destek posta kutumuzdan silinir. Kanuni
-        saklama veya uyuşmazlık gerekleri varsa gerekli kayıtlar bu amaçlarla sınırlı süre tutulabilir.
-      </p>
-      <p>
-        Google ve Unity’nin işlediği verilerin saklanması ve ilgili başvuru yolları kendi politikalarında açıklanır.
-        Destek adresimize, bize gönderdiğiniz mesajların silinmesi veya bilgi talepleriniz için başvurabilirsiniz.
-        Talebi değerlendirmek için gerekli en az doğrulamayı isteyebiliriz.
-      </p>
+      <article id="tr-7">
+        <h3>7. Mağaza değerlendirmeleri ve dış bağlantılar</h3>
+        <p>Oyla seçeneği sizi Google Play’e (Android) veya App Store’a (iOS) yönlendirebilir. Mağazaya gönderdiğiniz değerlendirmeler ilgili mağazanın kendi hizmet ve gizlilik koşullarına tabidir. Oyundaki yerel davet kaydı, gerçekten değerlendirme gönderdiğinizi doğrulamaz; yalnızca davet tercihlerinizi hatırlar. Oyunun kendi kullanıcı hesabı veya değerlendirme profili bulunmaz.</p>
+      </article>
 
-      <h2>10. Çocuklar</h2>
-      <p>
-        Oyun 4 yaş ve üzerindeki çocukları da hedefler. Oyun hesabı, doğum tarihi, çocuk adı, okul veya sosyal profil
-        alanı bulunmaz. Yerel oyun kayıtlarının tutulması, çocuğun bize kimlik bilgisi gönderdiği anlamına gelmez.
-        Çocukların e-posta desteğini bir ebeveyn veya yasal temsilci yardımıyla kullanmasını öneririz; destek mesajına
-        gereksiz çocuk bilgisi eklenmemelidir.
-      </p>
-      <p>
-        Reklam isteklerinin tüm oyuncular için çocuklara yönelik işlem ve genel izleyiciye uygun içerik ayarlarıyla
-        gönderilmesi hedeflenir; kişiye özel reklam seçenekleri kullanılmayacak şekilde yapılandırılmalıdır. Bu ayarlar,
-        SDK tarafından hiçbir teknik veri işlenmediği veya ebeveyn izninin alınmış olduğu anlamına gelmez.
-      </p>
-      <p>
-        4+ yayıncı hedefidir; mağazanın resmî derecelendirmesi henüz alınmamıştır. Karma yaş kitlesi için yaş / ebeveyn
-        alanı, dış bağlantı korumaları, izin düzeni ve mağaza yaş grupları, yayımlanan yapılandırmaya göre
-        kesinleştirilir.
-      </p>
+      <article id="tr-8">
+        <h3>8. Amaçlar ve hukuki dayanak</h3>
+        <p>Bilgiler; oyun işlevlerini sağlamak, tercihleri hatırlamak, destek vermek, teknik sorunları incelemek, reklam hizmetlerini yürütmek, isteğe bağlı anlık bildirimleri (açıldığında) iletmek ve geçerli yükümlülükleri karşılamak için işlenir. Zorunlu olmayan işlemler için gerekli seçim veya onay, ilgili bölgesel kurallara göre ayrıca alınmalıdır. Bu politika toplu rıza beyanı değildir.</p>
+      </article>
 
-      <h2>11. Güvenlik ve haklarınız</h2>
-      <p>
-        Yerel kayıtlar uygulamanın cihaz alanındadır. Reklam sağlayıcısının aktarım güvenliği kendi açıklamalarında
-        belirtilir; e-posta hizmetleri de kendi güvenlik koşullarına tabidir. Yerel kayıt dosyaları için uçtan uca veya
-        ayrıca şifrelenmiş saklama iddiasında bulunmuyoruz.
-      </p>
-      <p>
-        Bulunduğunuz yerdeki mevzuatın tanıdığı ölçüde kişisel verileriniz hakkında bilgi, erişim, düzeltme, silme,
-        işlemeye itiraz veya verdiğiniz izni geri çekme taleplerinizi
-        <a href="mailto:support.mirage.games@gmail.com">support.mirage.games@gmail.com</a>
-        adresine iletebilirsiniz. Türkiye’de uygulanabilir olduğu ölçüde 6698 sayılı Kanun kapsamındaki haklarınıza
-        ilişkin başvuruları da bu adrese yönlendirebilirsiniz. Üçüncü tarafın doğrudan kontrol ettiği kayıtlar için
-        ilgili sağlayıcıya başvurmanız gerekebilir.
-      </p>
+      <article id="tr-9">
+        <h3>9. Alıcılar ve ülkeler arası işleme</h3>
+        <p>İlgili işleve göre Google’ın reklam/mağaza hizmetleri, isteğe bağlı bildirimler açıkken Firebase Cloud Messaging, iOS’ta gerektiğinde Apple Push Notification service (APNs) ve Apple mağaza hizmetleri, Unity’nin etkin teknik hizmetleri ve e-posta hizmeti sağlayıcıları veri işleyebilir. Destek yazışmalarımız Gmail üzerinden yürütülür. Bu sağlayıcıların altyapıları başka ülkelerde bulunabilir. Gerekli aktarım koşulları ve güvenceleri, yayımlanan yapılandırma ve uygulanabilir hukuk bakımından değerlendirilmelidir. Kanuni bir talep veya yükümlülük olduğunda gerekli bilgiler yetkili makamlarla paylaşılabilir.</p>
+      </article>
 
-      <h2>12. Değişiklikler</h2>
-      <p>
-        Veri uygulamalarımız veya hizmetlerimiz değişirse bu politika güncellenir ve üstteki tarih değiştirilir.
-        Yeni bir seçim ya da onayın gerekli olduğu değişikliklerde bu politika metninin değiştirilmesi tek başına onay
-        yerine kullanılmaz.
-      </p>
+      <article id="tr-10">
+        <h3>10. Saklama ve silme</h3>
+        <p>Cihazdaki oyun kayıtlarını Android’de uygulama verisini temizleyerek veya iOS’ta uygulamayı silerek (ve varsa ilgili cihaz yedeklerini yöneterek) silebilirsiniz. Bu işlem ilerlemenizi ve tercihlerinizi kaybettirebilir; geri alınamayabilir. İşletim sistemi yedekleri varsa bunlar ayrı yedekleme ayarlarından yönetilir. Cihazınızdaki kayıtları kendi sunucumuzda tutmadığımız için bunları uzaktan geri getiremeyiz.</p>
+        <p>Destek yazışmaları, talebin sonuçlanmasından itibaren 3 ay sonra destek posta kutumuzdan silinir. Kanuni saklama veya uyuşmazlık gerekleri varsa gerekli kayıtlar bu amaçlarla sınırlı süre tutulabilir.</p>
+        <p>Google ve Unity’nin işlediği verilerin saklanması ve ilgili başvuru yolları kendi politikalarında açıklanır. Destek adresimize, bize gönderdiğiniz mesajların silinmesi veya bilgi talepleriniz için başvurabilirsiniz. Talebi değerlendirmek için gerekli en az doğrulamayı isteyebiliriz.</p>
+      </article>
 
-      <div class="contact">
-        <p>
-          Destek ve gizlilik:
-          <a href="mailto:support.mirage.games@gmail.com">support.mirage.games@gmail.com</a>
-        </p>
-      </div>
+      <article id="tr-11">
+        <h3>11. Çocuklar</h3>
+        <p>Oyun 4 yaş ve üzerindeki çocukları da hedefler. Oyun hesabı, doğum tarihi, çocuk adı, okul veya sosyal profil alanı bulunmaz. Yerel oyun kayıtlarının tutulması, çocuğun bize kimlik bilgisi gönderdiği anlamına gelmez. Çocukların e-posta desteğini bir ebeveyn veya yasal temsilci yardımıyla kullanmasını öneririz; destek mesajına gereksiz çocuk bilgisi eklenmemelidir.</p>
+        <p>Reklam isteklerinin tüm oyuncular için çocuklara yönelik işlem ve genel izleyiciye uygun içerik ayarlarıyla gönderilmesi hedeflenir; kişiye özel reklam seçenekleri kullanılmayacak şekilde yapılandırılmalıdır. Bu ayarlar, SDK tarafından hiçbir teknik veri işlenmediği veya ebeveyn izninin alınmış olduğu anlamına gelmez. 4+ yayıncı hedefidir; mağazanın resmî derecelendirmesi bu metinde doğrulanmış olarak sunulmaz.</p>
+      </article>
 
-      <footer>
-        Bu metin, 28 Kasım 2026 tarihli Android ve iOS kod / SDK incelemesine dayanır. Fiziksel cihaz ağ trafiği ve
-        mağazanın üretim reklam / onay yapılandırması bu kapsamda doğrulanmamıştır.
-      </footer>
-    </article>
+      <article id="tr-12">
+        <h3>12. Güvenlik ve haklarınız</h3>
+        <p>Yerel kayıtlar uygulamanın cihaz alanındadır. Reklam sağlayıcısının aktarım güvenliği kendi açıklamalarında belirtilir; e-posta hizmetleri de kendi güvenlik koşullarına tabidir. Yerel kayıt dosyaları için uçtan uca veya ayrıca şifrelenmiş saklama iddiasında bulunmuyoruz.</p>
+        <p>Bulunduğunuz yerdeki mevzuatın tanıdığı ölçüde kişisel verileriniz hakkında bilgi, erişim, düzeltme, silme, işlemeye itiraz veya verdiğiniz izni geri çekme taleplerinizi <a href="mailto:support.mirage.games@gmail.com">support.mirage.games@gmail.com</a> adresine iletebilirsiniz. Türkiye’de uygulanabilir olduğu ölçüde 6698 sayılı Kanun kapsamındaki haklarınıza ilişkin başvuruları da bu adrese yönlendirebilirsiniz. Üçüncü tarafın doğrudan kontrol ettiği kayıtlar için ilgili sağlayıcıya başvurmanız gerekebilir.</p>
+      </article>
 
-    <article id="policy-en" lang="en" hidden>
-      <header class="hero">
-        <h1>Ring Valley Color Stack Puzzle — Privacy Policy</h1>
-        <p class="meta">Last updated: 28 November 2026</p>
-        <p class="scope">
-          <strong>Scope:</strong> This policy describes the <em>current Android and iOS beta</em> builds.
-          The intended audience is ages 4 and older (including children) as a publisher intention; an official store age rating has not been obtained.
-          Current beta builds use Google’s sample / TEST ad units; they are not production ads and are not a claim about an approved production store advertising or consent configuration.
-        </p>
-      </header>
+      <article id="tr-13">
+        <h3>13. Değişiklikler</h3>
+        <p>Veri uygulamalarımız veya hizmetlerimiz değişirse bu politika güncellenir ve üstteki tarih değiştirilir. Yeni bir seçim ya da onayın gerekli olduğu değişikliklerde bu politika metninin değiştirilmesi tek başına onay yerine kullanılmaz.</p>
+      </article>
 
-      <h2>1. App and contact</h2>
-      <p>
-        This policy describes the <em>Ring Valley: Color Stack Puzzle</em> game for Android and iOS, also listed as
-        <em>Ring Valley Color Stack Puzzle</em> under the Ring Valley brand.
-      </p>
-      <ul>
-        <li>Publisher / data controller: Oğuz Berktaş (individual developer)</li>
-        <li>Country of establishment: Türkiye</li>
-        <li>Privacy and support: <a href="mailto:support.mirage.games@gmail.com">support.mirage.games@gmail.com</a></li>
-      </ul>
+      <p><a class="back-top" href="#en">English version ↓</a></p>
+    </section>
 
-      <h2>2. Local game records</h2>
-      <p>
-        The app stores level progress, stars, lives and refill timestamps, unfinished attempts, sound / help / haptic
-        preferences, avatar choice, introductory guidance, the acknowledged privacy-notice version and rating invitation
-        preferences in the app’s device storage. These records support gameplay continuity, avoid repeating the same
-        notice at every launch and prevent the same life transaction being applied twice. Continuing from that notice is
-        not consent for advertising or other processing and does not establish parental permission.
-      </p>
-      <p>
-        The current game has no account registration and does not upload these game records to a game server or
-        cloud-save account operated by us. Any device backup or transfer depends on your operating system and account
-        settings (for example Android backup / Google account, or iCloud / Apple ID settings).
-      </p>
-      <p>
-        The game does not request camera, microphone, contacts or GPS access. The video symbol represents a rewarded
-        advertisement, not a camera recording. Advertising providers may still infer approximate location from network
-        information.
-      </p>
+    <!-- ========== ENGLISH ========== -->
+    <section id="en" class="lang" lang="en" aria-labelledby="en-title">
+      <h2 id="en-title" class="section-title">Privacy Policy</h2>
+      <p class="meta">This text describes practices in the current Android and iOS beta builds. It does not claim verification of production advertising configuration or device network traffic.</p>
 
-      <h2>3. Advertising</h2>
-      <p>
-        We use Google AdMob / Google Mobile Ads SDK on Android and iOS. Because the SDK is linked, it may process
-        IP-derived location, identifiers, ad interactions and diagnostics for advertising, measurement and abuse
-        prevention; configuration and privacy choices affect processing. Linking the SDK is not a claim that no SDK data
-        is collected. Google describes TLS protection for SDK transmissions.
-      </p>
-      <p>
-        Current beta builds use Google’s official sample / TEST ad units (including the iOS beta). Sample test ads are
-        still delivered by the linked SDK and may involve technical processing; they are not production ads and are not
-        a consent exemption.
-      </p>
-      <p>
-        Watching an advertisement for an in-game life does not require you to provide sensitive information. Applicable
-        choices and consent must be provided according to the released advertising configuration and regional rules.
-        This policy is not itself an advertising consent form.
-      </p>
-      <p>
-        Google information:
-        <a href="https://policies.google.com/privacy" rel="noopener noreferrer">policies.google.com/privacy</a>
-        and
-        <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">partner-sites</a>.
-      </p>
-      <p>
-        You can manage advertising preferences in Android privacy / ad settings or iOS privacy / Apple Advertising
-        settings. These controls should not be assumed to stop every kind of technical processing. This app does not
-        present an App Tracking Transparency IDFA prompt for the current child-treated TEST configuration.
-      </p>
+      <details class="toc">
+        <summary>Contents</summary>
+        <ol>
+          <li><a href="#en-1">App and contact</a></li>
+          <li><a href="#en-2">Local game records</a></li>
+          <li><a href="#en-3">Advertising</a></li>
+          <li><a href="#en-4">Game engine services</a></li>
+          <li><a href="#en-5">Optional push notifications</a></li>
+          <li><a href="#en-6">Feedback and email</a></li>
+          <li><a href="#en-7">Store reviews and external links</a></li>
+          <li><a href="#en-8">Purposes and legal basis</a></li>
+          <li><a href="#en-9">Recipients and international processing</a></li>
+          <li><a href="#en-10">Retention and deletion</a></li>
+          <li><a href="#en-11">Children</a></li>
+          <li><a href="#en-12">Security and your rights</a></li>
+          <li><a href="#en-13">Updates</a></li>
+        </ol>
+      </details>
 
-      <h2>4. Game engine services</h2>
-      <p>
-        The game uses Unity. Depending on enabled technical features, Unity may process device / app information, error
-        records and performance data to support stability. This is separate from the advertising SDK.
-      </p>
-      <p>
-        Unity player privacy information:
-        <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener noreferrer">unity.com/legal/…</a>
-      </p>
+      <article id="en-1">
+        <h3>1. App and contact</h3>
+        <p>This policy describes the <strong>Ring Valley: Color Stack Puzzle</strong> game for Android and iOS, also listed as <strong>Ring Valley Color Stack Puzzle</strong> under the Ring Valley brand.</p>
+        <div class="contact-block">
+          <p><strong>Publisher / data controller:</strong> Oğuz Berktaş (individual developer)</p>
+          <p><strong>Country of establishment:</strong> Türkiye</p>
+          <p><strong>Privacy and support:</strong> <a href="mailto:support.mirage.games@gmail.com">support.mirage.games@gmail.com</a></p>
+        </div>
+      </article>
 
-      <h2>5. Feedback and email</h2>
-      <p>
-        Feedback is optional. Choosing Email transfers your message, and the app version automatically, to a draft in
-        your device’s email app. The game does not automatically send email. If you send that draft, your message,
-        sender address and associated email information reach our support inbox.
-      </p>
-      <p>
-        We use these messages to understand and answer requests and investigate issues. Do not include passwords,
-        payment card details or unnecessary sensitive information. Copy places the draft on your device clipboard.
-        Email and clipboard handling also depend on your device and selected apps.
-      </p>
+      <article id="en-2">
+        <h3>2. Local game records</h3>
+        <p>The app stores level progress, stars, lives and refill timestamps, unfinished attempts, sound/help/haptic preferences, avatar choice, introductory guidance, the privacy-notice acknowledgment version, and rating invitation preferences in the app’s device storage. These records support gameplay continuity, avoid repeating the same notice at every launch, and prevent the same life transaction being applied twice.</p>
+        <p>Continuing from the privacy notice is not consent for advertising or other processing and does not establish parental permission.</p>
+        <p>The current game has no account registration and does not upload these game records to a game server or cloud-save account operated by us. Any device backup or transfer depends on your operating system and account settings (for example Android backup / Google account, or iCloud / Apple ID settings).</p>
+        <p>The game does not request camera, microphone, contacts or GPS access. The video symbol represents a rewarded advertisement, not a camera recording. Advertising providers may still infer approximate location from network information.</p>
+      </article>
 
-      <h2>6. Store reviews and external links</h2>
-      <p>
-        Rate may open Google Play (Android) or the App Store (iOS). Reviews you submit there are handled under the
-        store’s service and privacy rules. The local invitation record does not confirm that a review was submitted; it
-        only remembers invitation choices. The game has no separate user account or review profile.
-      </p>
+      <article id="en-3">
+        <h3>3. Advertising</h3>
+        <p>We use Google AdMob / Google Mobile Ads SDK on Android and iOS. Because the SDK is linked, it may process IP-derived location, identifiers, ad interactions and diagnostics for advertising, measurement and abuse prevention; configuration and privacy choices affect processing. Linking the SDK is not a claim that no SDK data is collected. Google describes TLS protection for SDK transmissions.</p>
+        <p>Current beta builds use Google’s official sample / TEST ad units (including the iOS beta). Sample test ads are still delivered by the linked SDK and may involve technical processing; they are not production ads and are not a consent exemption.</p>
+        <p>Watching an advertisement for an in-game life does not require you to provide sensitive information. Applicable choices and consent must be provided according to the released advertising configuration and regional rules. This policy is not itself an advertising consent form.</p>
+        <p>Google information: <a href="https://policies.google.com/privacy" rel="noopener noreferrer">policies.google.com/privacy</a> and <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">policies.google.com/technologies/partner-sites</a>.</p>
+        <p>You can manage advertising preferences in Android privacy/ad settings or iOS privacy / Apple Advertising settings. These controls should not be assumed to stop every kind of technical processing. This app does not present an App Tracking Transparency IDFA prompt for the current child-treated TEST configuration.</p>
+      </article>
 
-      <h2>7. Purposes and legal basis</h2>
-      <p>
-        Information is used to provide gameplay functions, remember preferences, answer support requests, investigate
-        technical issues, operate advertising services and meet applicable obligations. Any required choice or consent
-        for optional processing must be obtained separately under applicable regional rules.
-      </p>
-      <p>
-        Applicable Turkish-law processing conditions for support, rights requests and mandatory records are assessed
-        separately from permissions needed for advertising or technical services. International distribution may involve
-        further local conditions. This policy does not seek blanket consent.
-      </p>
+      <article id="en-4">
+        <h3>4. Game engine services</h3>
+        <p>The game uses Unity. Depending on enabled technical features, Unity may process device/app information, error records and performance data to support stability. This is separate from the advertising SDK.</p>
+        <p>Unity player privacy information: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener noreferrer">unity.com/legal/game-player-and-app-user-privacy-policy</a>.</p>
+      </article>
 
-      <h2>8. Recipients and international processing</h2>
-      <p>
-        Depending on the feature, data may be processed by Google’s advertising / store services, Apple store services
-        where applicable, enabled Unity technical services and email providers. Our support inbox uses Gmail. Provider
-        infrastructure may be in other countries. Applicable transfer conditions and safeguards are assessed for the
-        released configuration and relevant law. Necessary information may also be disclosed to competent authorities
-        where a legal duty or lawful request applies.
-      </p>
+      <article id="en-5">
+        <h3>5. Optional push notifications</h3>
+        <p>In the beta, remote push notifications are optional and off by default. Enabling them requires the in-app settings switch and your operating system’s notification permission. A Firebase Cloud Messaging installation identifier is used to deliver and test notifications; on iOS, Apple Push Notification service (APNs) is also used. Analytics are not used for this feature. Current remote sends are targeted tests only; there are no marketing campaigns. You can withdraw by turning notifications off in app settings or system notification settings.</p>
+      </article>
 
-      <h2>9. Retention and deletion</h2>
-      <p>
-        You can remove local game records by clearing Android app data or by deleting the iOS app (and related device
-        backups, if any). This may permanently remove progress and preferences. Operating system backups, if any, are
-        managed separately. We cannot remotely restore local records that are not held on our servers.
-      </p>
-      <p>
-        Support correspondence is deleted from our support mailbox 3 months after the request is resolved. Necessary
-        records may be retained for a limited period where a legal retention duty or dispute requires it.
-      </p>
-      <p>
-        Google and Unity describe retention and request mechanisms in their policies. Contact
-        <a href="mailto:support.mirage.games@gmail.com">support.mirage.games@gmail.com</a>
-        to request information about, or deletion of, messages you sent us. We may request the minimum verification
-        needed to handle your request.
-      </p>
+      <article id="en-6">
+        <h3>6. Feedback and email</h3>
+        <p>Feedback is optional. Choosing Email transfers your message, and the app version automatically, to a draft in your device’s email app. The game does not automatically send email. If you send that draft, your message, sender address and associated email information reach our support inbox.</p>
+        <p>We use these messages to understand and answer requests and investigate issues. Do not include passwords, payment card details or unnecessary sensitive information. Copy places the draft on your device clipboard. Email and clipboard handling also depend on your device and selected apps.</p>
+      </article>
 
-      <h2>10. Children</h2>
-      <p>
-        The game is intended for ages 4 and older, including children. It has no account, date-of-birth, child-name,
-        school or social-profile fields. Local game records do not mean that a child has sent us identity details.
-        Children should use email support with help from a parent or guardian and should not include unnecessary child
-        information.
-      </p>
-      <p>
-        All-player child-directed ad treatment and general-audience content settings are intended, with personalised
-        advertising disabled. These settings do not mean that no technical data is processed or that parental permission
-        has been obtained.
-      </p>
-      <p>
-        Ages 4+ is the publisher intention, not an approved store rating. Any mixed-audience age / parent area,
-        external-link safeguards, consent arrangements and store age-group declarations are finalised according to the
-        released configuration.
-      </p>
+      <article id="en-7">
+        <h3>7. Store reviews and external links</h3>
+        <p>Rate may open Google Play (Android) or the App Store (iOS). Reviews you submit there are handled under the store’s service and privacy rules. The local invitation record does not confirm that a review was submitted; it only remembers invitation choices. The game has no separate user account or review profile.</p>
+      </article>
 
-      <h2>11. Security and your rights</h2>
-      <p>
-        Local records are kept within the app’s device storage. Advertising and email providers describe their own
-        transmission / security measures. We do not claim end-to-end encryption or separately encrypted storage for the
-        local game files.
-      </p>
-      <p>
-        Subject to the law applicable to you, you may contact us to request information, access, correction, deletion,
-        objection to processing or withdrawal of consent. Where Turkish Law No. 6698 applies, relevant requests may also
-        be sent to
-        <a href="mailto:support.mirage.games@gmail.com">support.mirage.games@gmail.com</a>.
-        Requests about data directly controlled by an external provider may need to be made to that provider.
-      </p>
+      <article id="en-8">
+        <h3>8. Purposes and legal basis</h3>
+        <p>Information is used to provide gameplay functions, remember preferences, answer support requests, investigate technical issues, operate advertising services, deliver optional push notifications when enabled and meet applicable obligations. Any required choice or consent for optional processing must be obtained separately under applicable regional rules. This policy does not seek blanket consent.</p>
+      </article>
 
-      <h2>12. Updates</h2>
-      <p>
-        We will update this policy and its date when data practices or services change. Updating this text alone does
-        not replace a new choice or consent where one is required.
-      </p>
+      <article id="en-9">
+        <h3>9. Recipients and international processing</h3>
+        <p>Depending on the feature, data may be processed by Google’s advertising/store services, Firebase Cloud Messaging when optional notifications are enabled, Apple Push Notification service (APNs) and Apple store services where applicable, enabled Unity technical services and email providers. Our support inbox uses Gmail. Provider infrastructure may be in other countries. Applicable transfer conditions and safeguards must be assessed for the released configuration and relevant law. Necessary information may also be disclosed to competent authorities where a legal duty or lawful request applies.</p>
+      </article>
 
-      <div class="contact">
-        <p>
-          Support and privacy:
-          <a href="mailto:support.mirage.games@gmail.com">support.mirage.games@gmail.com</a>
-        </p>
-      </div>
+      <article id="en-10">
+        <h3>10. Retention and deletion</h3>
+        <p>You can remove local game records by clearing Android app data or by deleting the iOS app (and related device backups, if any). This may permanently remove progress and preferences. Operating system backups, if any, are managed separately. We cannot remotely restore local records that are not held on our servers.</p>
+        <p>Support correspondence is deleted from our support mailbox 3 months after the request is resolved. Necessary records may be retained for a limited period where a legal retention duty or dispute requires it.</p>
+        <p>Google and Unity describe retention and request mechanisms in their policies. Contact <a href="mailto:support.mirage.games@gmail.com">support.mirage.games@gmail.com</a> to request information about, or deletion of, messages you sent us. We may request the minimum verification needed to handle your request.</p>
+      </article>
 
-      <footer>
-        This text is based on a code / SDK review for Android and iOS dated 28 November 2026. Device network traffic and
-        the production store advertising / consent configuration have not been verified in this scope.
-      </footer>
-    </article>
+      <article id="en-11">
+        <h3>11. Children</h3>
+        <p>The game is intended for ages 4 and older, including children. It has no account, date-of-birth, child-name, school or social-profile fields. Local game records do not mean that a child has sent us identity details. Children should use email support with help from a parent or guardian and should not include unnecessary child information.</p>
+        <p>All-player child-directed ad treatment and general-audience content settings are intended, with personalised advertising disabled. These settings do not mean that no technical data is processed or that parental permission has been obtained. Ages 4+ is the publisher intention; this text does not present an approved store rating as verified.</p>
+      </article>
+
+      <article id="en-12">
+        <h3>12. Security and your rights</h3>
+        <p>Local records are kept within the app’s device storage. Advertising and email providers describe their own transmission/security measures. We do not claim end-to-end encryption or separately encrypted storage for the local game files.</p>
+        <p>Subject to the law applicable to you, you may contact us to request information, access, correction, deletion, objection to processing or withdrawal of consent. Where Turkish Law No. 6698 applies, relevant requests may also be sent to the support address. Requests about data directly controlled by an external provider may need to be made to that provider.</p>
+      </article>
+
+      <article id="en-13">
+        <h3>13. Updates</h3>
+        <p>We will update this policy and its date when data practices or services change. Updating this text alone does not replace a new choice or consent where one is required.</p>
+      </article>
+
+      <p><a class="back-top" href="#tr">Türkçe sürüm ↑</a></p>
+    </section>
+
+    <footer>
+      <p>Ring Valley Color Stack Puzzle — Oğuz Berktaş</p>
+      <p><a href="#tr">Türkçe</a> · <a href="#en">English</a></p>
+    </footer>
   </div>
-
-  <script>
-    (function () {
-      var tr = document.getElementById("policy-tr");
-      var en = document.getElementById("policy-en");
-      var btnTr = document.getElementById("btn-tr");
-      var btnEn = document.getElementById("btn-en");
-
-      function setLang(lang) {
-        var isTr = lang === "tr";
-        tr.hidden = !isTr;
-        en.hidden = isTr;
-        btnTr.setAttribute("aria-pressed", String(isTr));
-        btnEn.setAttribute("aria-pressed", String(!isTr));
-        document.documentElement.lang = lang;
-        try {
-          localStorage.setItem("rv-privacy-lang", lang);
-        } catch (e) {}
-      }
-
-      btnTr.addEventListener("click", function () { setLang("tr"); });
-      btnEn.addEventListener("click", function () { setLang("en"); });
-
-      var initial = "tr";
-      try {
-        var saved = localStorage.getItem("rv-privacy-lang");
-        if (saved === "en" || saved === "tr") initial = saved;
-        else if (navigator.language && navigator.language.toLowerCase().indexOf("tr") !== 0) initial = "en";
-      } catch (e) {
-        if (navigator.language && navigator.language.toLowerCase().indexOf("tr") !== 0) initial = "en";
-      }
-      setLang(initial);
-    })();
-  </script>
 </body>
 </html>
