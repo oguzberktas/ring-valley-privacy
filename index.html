@@ -205,7 +205,7 @@
     <!-- ========== TÜRKÇE ========== -->
     <section id="tr" class="lang" lang="tr" aria-labelledby="tr-title">
       <h2 id="tr-title" class="section-title">Gizlilik Politikası</h2>
-      <p class="meta">Bu metin, mevcut Android ve iOS beta sürümlerindeki uygulamaları açıklar. Üretim reklam yapılandırması veya cihaz ağ trafiği doğrulaması iddiası içermez.</p>
+      <p class="meta">Bu metin, mevcut Android kapalı test ve iOS beta sürümlerindeki uygulamaları açıklar. Üretim reklam birimleri veya cihaz ağ trafiği doğrulaması iddiası içermez.</p>
 
       <details class="toc">
         <summary>İçindekiler</summary>
@@ -247,10 +247,11 @@
       <article id="tr-3">
         <h3>3. Reklam hizmetleri</h3>
         <p>Android ve iOS sürümlerinde Google AdMob / Google Mobile Ads SDK kullanılır. SDK bağlı olduğu için reklam sunumu ve ölçümü ile kötüye kullanımın önlenmesi amacıyla IP adresi ve buradan türeyen yaklaşık konum, reklam/cihaz tanımlayıcıları, reklam etkileşimleri ve teknik tanılama verilerini işleyebilir. SDK’nın bağlı olması, hiçbir SDK verisi toplanmadığı iddiası değildir. Google, bu SDK aktarımlarında TLS kullandığını bildirir.</p>
-        <p>Güncel beta sürümleri Google’ın resmi örnek / TEST reklam birimlerini kullanır (iOS beta dahil). Örnek test reklamları da bağlı SDK üzerinden gelir ve teknik işlem içerebilir; üretim reklamı değildir ve onay muafiyeti sağlamaz.</p>
-        <p>Reklam izlemek karşılığında verilen oyun içi can ödülü, hassas bilgi paylaşmanız koşuluna bağlanmaz. Kullanılabilir seçenekler ve gerekli onaylar, yayımlanan sürümün reklam yapılandırması ve geçerli bölgesel kurallar doğrultusunda sunulmalıdır. Bu politika tek başına reklam onayı değildir.</p>
+        <p>Android kapalı test sürümü, <code>com.miragegames.ringvalley</code> paketi için doğrulanmış AdMob uygulama kimliğini kullanır; ödüllü ve geçiş reklam birimleri Google’ın resmi örnek / TEST birim kimlikleridir. iOS beta sürümü Google’ın resmi TEST uygulama ve reklam birim kimliklerini kullanmaya devam eder. TEST birimleri de bağlı SDK üzerinden gelir ve teknik işlem içerebilir; üretim reklam birimi değildir ve onay muafiyeti sağlamaz.</p>
+        <p>Google User Messaging Platform (UMP), AdMob uygulama yapılandırması ve geçerli bölgesel kurallar gerektiriyorsa gizlilik veya onay mesajı gösterebilir. Bu politika metni o onay formu değildir; gösterilen seçenekler UMP akışı üzerinden işlenir.</p>
+        <p>Reklam izlemek karşılığında verilen oyun içi can ödülü, hassas bilgi paylaşmanız koşuluna bağlanmaz. Kullanılabilir seçenekler ve gerekli onaylar, yayımlanan sürümün reklam yapılandırması ve geçerli bölgesel kurallar doğrultusunda sunulmalıdır.</p>
         <p>Google’ın açıklamaları: <a href="https://policies.google.com/privacy" rel="noopener noreferrer">policies.google.com/privacy</a> ve <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">policies.google.com/technologies/partner-sites</a>.</p>
-        <p>Reklam tercihlerinizi Android gizlilik/reklam ayarlarından veya iOS gizlilik / Apple Advertising ayarlarından yönetebilirsiniz. Tercih değişikliğinin her tür teknik veri işlemeyi durdurduğu varsayılmamalıdır. Bu uygulama, mevcut çocuklara yönelik TEST yapılandırmasında App Tracking Transparency IDFA istemi göstermez.</p>
+        <p>Reklam tercihlerinizi Android gizlilik/reklam ayarlarından veya iOS gizlilik / Apple Advertising ayarlarından yönetebilirsiniz. Tercih değişikliğinin her tür teknik veri işlemeyi durdurduğu varsayılmamalıdır. Bu uygulama, mevcut çocuklara yönelik yapılandırmada App Tracking Transparency IDFA istemi göstermez.</p>
       </article>
 
       <article id="tr-4">
@@ -261,7 +262,10 @@
 
       <article id="tr-5">
         <h3>5. İsteğe bağlı anlık bildirimler</h3>
-        <p>Beta sürümünde uzak anlık bildirimler isteğe bağlıdır ve varsayılan olarak kapalıdır. Açmak için uygulama ayarlarındaki anahtarı kullanmanız ve işletim sisteminin bildirim iznini vermeniz gerekir. Bildirimleri iletmek ve test etmek için Firebase Cloud Messaging kurulum tanımlayıcısı kullanılır; iOS’ta Apple Push Notification service (APNs) de kullanılır. Bu özellik için analitik kullanılmaz. Mevcut uzak gönderimler yalnızca hedefli testlerdir; pazarlama kampanyası yapılmaz. Bildirimleri uygulama ayarlarından veya sistem bildirim ayarlarından kapatarak geri çekebilirsiniz.</p>
+        <p>Bildirimler isteğe bağlıdır ve varsayılan olarak kapalıdır. Açmak için uygulama ayarlarındaki anahtarı kullanmanız ve işletim sisteminin bildirim iznini vermeniz gerekir. Bu anahtar iki ayrı amacı açar; ikisi de aynı tercih ve izin koşuluna bağlıdır.</p>
+        <p><strong>Uzak iletiler (Firebase Cloud Messaging):</strong> Tercih ve izin verildiğinde uygulama, isteğe bağlı uzak iletiler için FCM kurulum tanımlayıcısını kullanabilir; iOS’ta Apple Push Notification service (APNs) de kullanılır. Bu özellik için analitik kullanılmaz. Uzak gönderimler yapıldığında bunlar hedefli testlerdir; pazarlama kampanyası yapılmaz. Anahtarı açmak, uzak bir bildirimin gönderileceğini veya başarıyla iletileceğini garanti etmez.</p>
+        <p><strong>Yerel cihaz hatırlatıcıları:</strong> Aynı tercih ve izinle cihaz, FCM uzak iletisi olmayan yerel hatırlatıcılar zamanlayabilir: (1) sıfır cana düşünce silahlanan ve doğal olarak tam doluma ulaşan can yenilemesi için “canlar doldu” hatırlatıcısı; (2) bundan bağımsız 7 günlük geri dönüş hatırlatıcısı. Bunlar cihazda zamanlanır; uzak teslimat başarısı iddiası taşımaz.</p>
+        <p>Bildirimleri uygulama ayarlarından veya sistem bildirim ayarlarından kapatarak geri çekebilirsiniz; kapatma yerel hatırlatıcıları da iptal eder.</p>
       </article>
 
       <article id="tr-6">
@@ -277,7 +281,7 @@
 
       <article id="tr-8">
         <h3>8. Amaçlar ve hukuki dayanak</h3>
-        <p>Bilgiler; oyun işlevlerini sağlamak, tercihleri hatırlamak, destek vermek, teknik sorunları incelemek, reklam hizmetlerini yürütmek, isteğe bağlı anlık bildirimleri (açıldığında) iletmek ve geçerli yükümlülükleri karşılamak için işlenir. Zorunlu olmayan işlemler için gerekli seçim veya onay, ilgili bölgesel kurallara göre ayrıca alınmalıdır. Bu politika toplu rıza beyanı değildir.</p>
+        <p>Bilgiler; oyun işlevlerini sağlamak, tercihleri hatırlamak, destek vermek, teknik sorunları incelemek, reklam hizmetlerini (AdMob/UMP dahil) yürütmek, isteğe bağlı uzak FCM iletilerini (açıldığında ve gönderildiğinde) iletmeye çalışmak, yerel can-dolum ve 7 günlük hatırlatıcıları zamanlamak ve geçerli yükümlülükleri karşılamak için işlenir. Zorunlu olmayan işlemler için gerekli seçim veya onay, ilgili bölgesel kurallara göre ayrıca alınmalıdır. Bu politika toplu rıza beyanı değildir.</p>
       </article>
 
       <article id="tr-9">
@@ -315,7 +319,7 @@
     <!-- ========== ENGLISH ========== -->
     <section id="en" class="lang" lang="en" aria-labelledby="en-title">
       <h2 id="en-title" class="section-title">Privacy Policy</h2>
-      <p class="meta">This text describes practices in the current Android and iOS beta builds. It does not claim verification of production advertising configuration or device network traffic.</p>
+      <p class="meta">This text describes practices in the current Android closed-test and iOS beta builds. It does not claim production ad units or verification of device network traffic.</p>
 
       <details class="toc">
         <summary>Contents</summary>
